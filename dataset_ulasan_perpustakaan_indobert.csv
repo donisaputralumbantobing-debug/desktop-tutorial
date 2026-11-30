@@ -1,0 +1,121 @@
+﻿id,ulasan,label
+1,Petugas perpustakaan sangat ramah dan membantu saya menemukan buku yang dibutuhkan.,positif
+61,Petugas perpustakaan kurang ramah ketika saya menanyakan lokasi buku.,negatif
+2,Proses peminjaman buku berlangsung cepat dan tidak berbelit-belit.,positif
+62,Saya harus menunggu terlalu lama untuk meminjam sebuah buku.,negatif
+3,"Ruang baca bersih, nyaman, dan memiliki pencahayaan yang baik.",positif
+63,Ruang baca kotor dan banyak sampah yang tidak dibersihkan.,negatif
+4,Koleksi buku cukup lengkap sehingga saya mudah mencari referensi kuliah.,positif
+64,Koleksi buku untuk mata kuliah saya sangat terbatas.,negatif
+5,Fasilitas komputer di perpustakaan sangat membantu pengerjaan tugas.,positif
+65,Komputer perpustakaan sering mengalami kerusakan.,negatif
+6,Suasana perpustakaan tenang sehingga saya bisa belajar dengan fokus.,positif
+66,Suasana perpustakaan terlalu bising sehingga sulit berkonsentrasi.,negatif
+7,Petugas menjelaskan prosedur peminjaman dengan jelas dan sabar.,positif
+67,Petugas tidak menjelaskan prosedur peminjaman dengan baik.,negatif
+8,Saya puas dengan pelayanan perpustakaan yang semakin baik.,positif
+68,Saya kecewa karena pelayanan perpustakaan semakin lambat.,negatif
+9,Area diskusi kelompok tersedia dan kondisinya cukup nyaman.,positif
+69,Ruang diskusi kelompok sering penuh dan sulit digunakan.,negatif
+10,Pengembalian buku dapat dilakukan dengan mudah dan cepat.,positif
+70,Proses pengembalian buku membutuhkan waktu yang terlalu lama.,negatif
+11,Informasi ketersediaan buku pada katalog sesuai dengan kondisi rak.,positif
+71,Informasi ketersediaan buku pada katalog tidak sesuai dengan kondisi rak.,negatif
+12,Wi-Fi perpustakaan stabil dan mendukung kegiatan belajar.,positif
+72,Jaringan Wi-Fi sering terputus ketika digunakan untuk belajar.,negatif
+13,Jam operasional perpustakaan sangat membantu mahasiswa yang ingin belajar setelah kuliah.,positif
+73,Jam operasional perpustakaan terlalu singkat bagi mahasiswa.,negatif
+14,Kursi dan meja baca tertata rapi serta nyaman digunakan.,positif
+74,Kursi baca banyak yang rusak dan tidak nyaman digunakan.,negatif
+15,Petugas cepat membantu ketika saya mengalami kendala saat meminjam buku.,positif
+75,Petugas lambat membantu ketika saya mengalami kendala peminjaman.,negatif
+16,Buku yang saya cari tersedia dalam kondisi baik.,positif
+76,Buku yang saya cari tersedia dalam kondisi rusak.,negatif
+17,Ruang perpustakaan memiliki pendingin udara yang membuat kegiatan membaca nyaman.,positif
+77,Pendingin udara di ruang perpustakaan tidak berfungsi dengan baik.,negatif
+18,Proses pendaftaran anggota perpustakaan sangat mudah.,positif
+78,Proses pendaftaran anggota terlalu rumit.,negatif
+19,Sistem katalog digital memudahkan saya menemukan lokasi buku.,positif
+79,Sistem katalog digital sulit digunakan dan sering mengalami gangguan.,negatif
+20,Pelayanan pengurusan kartu anggota berlangsung cepat.,positif
+80,Pengurusan kartu anggota membutuhkan waktu yang lama.,negatif
+21,Perpustakaan menyediakan banyak referensi yang relevan dengan mata kuliah.,positif
+81,Referensi untuk beberapa mata kuliah sulit ditemukan di perpustakaan.,negatif
+22,Area membaca cukup luas sehingga mahasiswa tidak kesulitan mencari tempat duduk.,positif
+82,Area membaca terlalu sempit sehingga banyak mahasiswa tidak mendapat tempat duduk.,negatif
+23,Petugas selalu bersikap sopan ketika melayani pengunjung.,positif
+83,Petugas kurang sopan ketika menjawab pertanyaan pengunjung.,negatif
+24,Saya senang karena perpustakaan menyediakan layanan peminjaman yang praktis.,positif
+84,Saya tidak puas dengan pelayanan perpustakaan yang diberikan.,negatif
+25,Kebersihan toilet dan area umum perpustakaan terjaga dengan baik.,positif
+85,Toilet perpustakaan kotor dan kurang terawat.,negatif
+26,Komputer pencarian katalog berfungsi dengan lancar.,positif
+86,Komputer untuk mencari katalog sering tidak dapat digunakan.,negatif
+27,Proses perpanjangan masa pinjam buku sangat praktis.,positif
+87,Perpanjangan masa pinjam buku memiliki prosedur yang membingungkan.,negatif
+28,Penataan rak buku memudahkan saya menemukan kategori yang dicari.,positif
+88,Penataan rak buku tidak teratur sehingga sulit menemukan koleksi.,negatif
+29,Petugas memberikan solusi yang tepat ketika buku yang dicari tidak ditemukan.,positif
+89,Petugas tidak memberikan solusi ketika buku yang dicari tidak ditemukan.,negatif
+30,Perpustakaan menjadi tempat yang nyaman untuk menyelesaikan tugas.,positif
+90,Perpustakaan bukan tempat yang nyaman untuk menyelesaikan tugas.,negatif
+31,Fasilitas membaca sudah memadai dan dirawat dengan baik.,positif
+91,Fasilitas membaca kurang memadai dan tidak dirawat dengan baik.,negatif
+32,Saya mendapatkan referensi yang dibutuhkan tanpa harus menunggu lama.,positif
+92,Saya tidak mendapatkan referensi yang dibutuhkan karena proses layanan lambat.,negatif
+33,Pelayanan pengembalian buku sangat tertib dan efisien.,positif
+93,Pelayanan pengembalian buku tidak tertib.,negatif
+34,Ruang diskusi bersih dan dapat digunakan sesuai kebutuhan mahasiswa.,positif
+94,Ruang diskusi kotor dan fasilitasnya tidak lengkap.,negatif
+35,Koleksi buku terbaru menambah pilihan referensi untuk penelitian.,positif
+95,Koleksi buku yang tersedia sudah lama dan jarang diperbarui.,negatif
+36,Petugas memberikan informasi denda dengan transparan.,positif
+96,Informasi mengenai denda peminjaman tidak disampaikan dengan jelas.,negatif
+37,Saya merasa terbantu dengan layanan perpustakaan digital.,positif
+97,Layanan perpustakaan digital sulit diakses.,negatif
+38,Proses peminjaman melalui sistem komputer sangat mudah dipahami.,positif
+98,Sistem peminjaman melalui komputer sering mengalami kesalahan.,negatif
+39,Perpustakaan menyediakan suasana belajar yang kondusif.,positif
+99,Suasana perpustakaan tidak mendukung kegiatan belajar.,negatif
+40,Fasilitas yang tersedia sesuai dengan kebutuhan mahasiswa.,positif
+100,Fasilitas yang tersedia tidak sesuai dengan kebutuhan mahasiswa.,negatif
+41,Petugas tanggap ketika saya melaporkan masalah pada katalog.,positif
+101,Petugas tidak tanggap ketika saya melaporkan masalah katalog.,negatif
+42,Rak buku diberi label dengan jelas sehingga mudah dicari.,positif
+102,Label pada rak buku tidak jelas dan membingungkan.,negatif
+43,Area baca memiliki banyak stopkontak yang berfungsi dengan baik.,positif
+103,Stopkontak di area baca banyak yang tidak berfungsi.,negatif
+44,Saya dapat menggunakan fasilitas perpustakaan tanpa mengalami kesulitan.,positif
+104,Saya mengalami kesulitan ketika menggunakan fasilitas perpustakaan.,negatif
+45,Informasi jadwal operasional disampaikan dengan jelas.,positif
+105,Informasi jadwal operasional tidak diperbarui sehingga membingungkan.,negatif
+46,Pelayanan petugas konsisten ramah kepada setiap pengunjung.,positif
+106,Pelayanan petugas berbeda-beda dan sering kurang ramah.,negatif
+47,Ruang belajar kelompok membantu kami berdiskusi dengan nyaman.,positif
+107,Ruang belajar kelompok tidak nyaman untuk berdiskusi.,negatif
+48,Buku yang dipinjam tercatat dengan benar pada sistem.,positif
+108,Data peminjaman buku pada sistem sering tidak tercatat dengan benar.,negatif
+49,Perpustakaan memberikan pengalaman belajar yang menyenangkan.,positif
+109,Pengalaman menggunakan perpustakaan sangat mengecewakan.,negatif
+50,Saya puas karena proses pencarian dan peminjaman buku berjalan lancar.,positif
+110,Proses pencarian dan peminjaman buku berjalan lambat dan tidak praktis.,negatif
+51,Fasilitas perpustakaan terawat dan mendukung aktivitas akademik.,positif
+111,Fasilitas perpustakaan kurang terawat dan menghambat kegiatan belajar.,negatif
+52,Petugas membantu mencarikan alternatif referensi ketika buku utama sedang dipinjam.,positif
+112,Petugas tidak membantu mencari alternatif ketika buku utama sedang dipinjam.,negatif
+53,Prosedur penggunaan ruang diskusi mudah dimengerti.,positif
+113,Prosedur penggunaan ruang diskusi sulit dipahami.,negatif
+54,Area baca memiliki suasana yang nyaman untuk belajar dalam waktu lama.,positif
+114,Area baca panas dan tidak nyaman untuk belajar dalam waktu lama.,negatif
+55,Koleksi referensi digital dapat diakses dengan mudah.,positif
+115,Koleksi referensi digital sulit ditemukan dan diakses.,negatif
+56,Pengumuman mengenai layanan perpustakaan selalu diperbarui.,positif
+116,Pengumuman mengenai perubahan layanan sering terlambat disampaikan.,negatif
+57,Saya merasa pelayanan perpustakaan semakin responsif.,positif
+117,Pelayanan perpustakaan tidak responsif terhadap keluhan mahasiswa.,negatif
+58,Meja baca cukup luas untuk membuka beberapa buku sekaligus.,positif
+118,Meja baca terlalu sempit untuk membuka beberapa buku sekaligus.,negatif
+59,Petugas menjawab pertanyaan saya dengan informatif.,positif
+119,Petugas tidak mampu menjawab pertanyaan saya dengan jelas.,negatif
+60,Proses peminjaman dan pengembalian buku berjalan tertib.,positif
+120,Proses peminjaman dan pengembalian buku sering tidak tertib.,negatif
